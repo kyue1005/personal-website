@@ -1,44 +1,233 @@
 <!DOCTYPE html>
-<html lang="en" ng-app="snakeApp">
+<html lang="en">
   <head>
-    <title>Kelvin Yue's Homepage</title>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <!--[if IE]>
-      <script src="//html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kelvin Yue | Senior DevOps &amp; Platform Engineer</title>
+    <meta name="description" content="Senior DevOps and Platform Engineer in Hong Kong specializing in Kubernetes, GitOps, multi-cloud infrastructure, observability, and AI platform delivery.">
+    <meta name="theme-color" content="#f8fafc">
+    <meta property="og:title" content="Kelvin Yue | Senior DevOps &amp; Platform Engineer">
+    <meta property="og:description" content="Kubernetes, GitOps, multi-cloud, observability, and AI platform delivery for production systems.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://snakeyue.com/">
+    <link rel="canonical" href="https://snakeyue.com/">
     <link rel="Shortcut Icon" type="image/x-icon" href="images/favicon.ico">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
-    <link rel="stylesheet" href="stylesheets/style.css" title="" type="text/css" />
-    <script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.4/jquery.min.js"></script>
-    <script src="//ajax.googleapis.com/ajax/libs/angularjs/1.2.25/angular.min.js"></script>
-    <script src="//ajax.googleapis.com/ajax/libs/angularjs/1.2.25/angular-route.js"></script>
-    <script>
-      (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
-      (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
-      m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
-      })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
-    
-      ga('create', 'UA-68982593-1', 'auto');
-    
-    </script>
+    <link rel="stylesheet" href="stylesheets/style.css">
   </head>
-  <body ng-controller="mainController">
-    <nav class="navbar">
-        <ul class="nav navbar-nav">
-          <li><a href="#"><i class="fa fa-home"></i> Home</a></li>
-          <li><a href="#about"><i class="fa fa-user"></i> About</a></li>
-          <li><a href="http://blog.snakeyue.com"><i class="fa fa-file-text"></i> Blog</a></li>
-          <li><a href="#project"><i class="fa fa-tasks"></i> Project</a></li>
-          <li><a href="#contact"><i class="fa fa-comment"></i> Contact</a></li>
-        </ul>
-    </nav>
-    <div id="main">
-        <div ng-view></div>
-    </div>
-    
-    <!-- Credits to https://codepen.io/hendo13/pen/bLzAi -->
-    <script type="text/javascript" src="js/main.js" charset="utf-8"></script>
-    <script type="text/javascript" src="js/visual.js" charset="utf-8"></script>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#top" aria-label="Kelvin Yue home">
+          <span class="brand-mark" aria-hidden="true">KY</span>
+          <span>Kelvin Yue</span>
+        </a>
+        <div class="nav-links">
+          <a href="#expertise">Expertise</a>
+          <a href="#featured-work">Featured Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Hong Kong based senior platform engineer</p>
+          <h1 id="hero-title">Cloud, Kubernetes, and AI platform delivery for production systems.</h1>
+          <p class="hero-summary">
+            I design and operate scalable infrastructure across AWS, GCP, Alibaba Cloud,
+            and hybrid environments, with deep experience in Kubernetes, GitOps,
+            observability, security, and production AI/ML workloads.
+          </p>
+          <div class="hero-actions" aria-label="Primary contact links">
+            <a class="button primary" href="mailto:kyue1005@gmail.com">Email me</a>
+            <a class="button" href="https://github.com/kyue1005" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a class="button" href="https://www.linkedin.com/in/kyue1005/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          </div>
+        </div>
+
+        <aside class="platform-visual" aria-label="Platform delivery focus">
+          <div class="visual-header">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Platform delivery map</span>
+          </div>
+          <div class="flow-grid" aria-hidden="true">
+            <div class="flow-node cloud">Cloud<br>AWS / GCP / Alibaba</div>
+            <div class="flow-node data">Data<br>AWS Glue</div>
+            <div class="flow-node train">Training<br>cnvrg.io</div>
+            <div class="flow-node model">Model<br>SageMaker</div>
+            <div class="flow-node runtime">Runtime<br>Kubernetes</div>
+            <div class="flow-node observe">Operate<br>LGTM / Prometheus</div>
+          </div>
+          <ul class="visual-notes">
+            <li>GitOps and IaC across production infrastructure</li>
+            <li>Inference serving for financial-services AI workloads</li>
+            <li>Global cloud and on-prem operations for 80+ locations</li>
+          </ul>
+        </aside>
+      </section>
+
+      <section class="impact section" aria-label="Professional impact highlights">
+        <div>
+          <strong>8+</strong>
+          <span>years in cloud, DevOps, and platform engineering</span>
+        </div>
+        <div>
+          <strong>80+</strong>
+          <span>locations supported across global VR operations</span>
+        </div>
+        <div>
+          <strong>3</strong>
+          <span>major cloud platforms: AWS, GCP, Alibaba Cloud</span>
+        </div>
+        <div>
+          <strong>CKA</strong>
+          <span>certified Kubernetes and GitOps practitioner</span>
+        </div>
+      </section>
+
+      <section id="expertise" class="section" aria-labelledby="expertise-title">
+        <div class="section-heading">
+          <p class="eyebrow">Expertise</p>
+          <h2 id="expertise-title">Platform engineering for reliable, auditable systems.</h2>
+        </div>
+        <div class="grid four">
+          <article class="card">
+            <h3>Cloud Architecture</h3>
+            <p>AWS, GCP, Alibaba Cloud, hybrid environments, multi-region design, networking, IAM, and managed services.</p>
+          </article>
+          <article class="card">
+            <h3>Kubernetes &amp; GitOps</h3>
+            <p>EKS, GKE, ArgoCD, Terraform, GitLab CI, release automation, and repeatable infrastructure workflows.</p>
+          </article>
+          <article class="card">
+            <h3>Observability &amp; Reliability</h3>
+            <p>Prometheus, LGTM/ELK, alerts, runbooks, SLO-oriented operations, and incident response practices.</p>
+          </article>
+          <article class="card">
+            <h3>Security &amp; Governance</h3>
+            <p>Least-privilege access, secret management, ISO 27001/9001 audit participation, and cost governance.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="featured-work" class="section" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <p class="eyebrow">Featured work</p>
+          <h2 id="featured-title">Infrastructure depth with AI platform delivery experience.</h2>
+        </div>
+        <div class="feature-list">
+          <article class="feature">
+            <div class="feature-meta">
+              <p class="feature-kicker">Financial services AI platform</p>
+              <h3>Document intelligence system for a local Hong Kong bank</h3>
+            </div>
+            <p>
+              Built and operated document intelligence systems in a secure financial-services
+              environment, supporting Kubernetes inference serving, AWS Glue data workflows,
+              Amazon SageMaker model pipelines, and cnvrg.io model training collaboration with
+              data scientists.
+            </p>
+          </article>
+          <article class="feature">
+            <div class="feature-meta">
+              <p class="feature-kicker">Global location platform operations</p>
+              <h3>Cloud and on-prem platforms for SandboxVR</h3>
+            </div>
+            <p>
+              Designed and operated global cloud and store infrastructure across 80+ locations
+              using Terraform, ArgoCD, GitOps, Nomad, Consul, and observability tooling to
+              improve deployment consistency and operational traceability.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <p class="eyebrow">Experience</p>
+          <h2 id="experience-title">Recent roles focused on platform scale, automation, and operational quality.</h2>
+        </div>
+        <div class="timeline">
+          <article class="role">
+            <div class="role-heading">
+              <h3>SandboxVR</h3>
+              <p>Senior DevOps Engineer | 2024/09 - Present</p>
+            </div>
+            <p>
+              Designing and operating cloud and on-prem clusters for VR gaming operations,
+              improving deployment consistency through Terraform, ArgoCD, GitOps, and monitoring practices.
+            </p>
+          </article>
+          <article class="role">
+            <div class="role-heading">
+              <h3>Apoidea Group</h3>
+              <p>DevOps Lead / Senior DevOps Engineer | 2021/07 - 2024/09</p>
+            </div>
+            <p>
+              Led DevOps delivery for AI-powered financial-services products, multi-account AWS
+              environments, ISO audit participation, secure GitOps workflows, and MLOps platform collaboration.
+            </p>
+          </article>
+          <article class="role">
+            <div class="role-heading">
+              <h3>Lalamove</h3>
+              <p>DevOps Engineer | 2020/07 - 2021/07</p>
+            </div>
+            <p>
+              Managed regional EKS clusters, GitOps workflows, Terraform-managed infrastructure,
+              Kafka on Kubernetes, and application modernization for 24/7 logistics systems.
+            </p>
+          </article>
+          <article class="role">
+            <div class="role-heading">
+              <h3>South China Morning Post</h3>
+              <p>Senior Engineer I / Web Developer | 2014/08 - 2020/07</p>
+            </div>
+            <p>
+              Delivered CI/CD pipelines, Kubernetes operations, CDN acceleration, monitoring,
+              Vault-based secret management, Drupal systems, and customer-facing Node.js applications.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split-section" aria-labelledby="credentials-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Credentials</p>
+          <h2 id="credentials-title">Validated cloud and infrastructure credentials.</h2>
+        </div>
+        <div>
+          <ul class="pill-list">
+            <li>Google Professional Cloud Architect</li>
+            <li>Alibaba Cloud Architect</li>
+            <li>Certified Kubernetes Administrator</li>
+            <li>MongoDB Certified DBA</li>
+          </ul>
+          <p class="education">BSc Computer Science, The Chinese University of Hong Kong</p>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">Available for senior DevOps, platform engineering, and cloud infrastructure conversations.</h2>
+          <p>Based in Hong Kong. Fluent in English and Cantonese, conversational in Mandarin.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:kyue1005@gmail.com">kyue1005@gmail.com</a>
+          <a href="https://github.com/kyue1005" target="_blank" rel="noopener noreferrer">github.com/kyue1005</a>
+          <a href="https://www.linkedin.com/in/kyue1005/" target="_blank" rel="noopener noreferrer">linkedin.com/in/kyue1005</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span data-current-year>2026</span> Kelvin Yue</span>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="js/main.js"></script>
   </body>
 </html>
